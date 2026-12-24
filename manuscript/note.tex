@@ -1,0 +1,300 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={An unbounded gap for independent feedback vertex sets in claw-free graphs. Answering the question of Dabrowski, Johnson, Paesani, Paulusma and Zamaraev},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Near-bipartite graphs and induced stars; CC BY 4.0}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\fvs}{\operatorname{fvs}}
+\newcommand{\ifvs}{\operatorname{ifvs}}
+\title{An unbounded gap for independent feedback vertex sets in claw-free graphs\\[4pt]
+\large Answering the question of Dabrowski, Johnson, Paesani, Paulusma and Zamaraev}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{23 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+A fourteen-vertex line graph answers Open Problem~2 of Dabrowski,
+Johnson, Paesani, Paulusma and Zamaraev \cite[\S5, p.~21]{source}
+affirmatively. Four vertices suffice to destroy all cycles, but five
+are needed if the deleted vertices must be independent. The obstruction
+is that no matching of four edges in the underlying graph leaves a
+spanning path. Joining copies gives an unbounded additive gap in
+connected claw-free near-bipartite graphs. For $r\ge3$, tracking cycle rank shows that in $K_{1,r}$-free
+near-bipartite graphs the independent minimum is at most $2r-3$
+times the ordinary minimum.
+\end{abstract}
+
+\section{The question}
+
+In a finite simple graph $G$, a \emph{feedback vertex set} is a set
+whose deletion leaves a forest. Write $\fvs(G)$ for its minimum size.
+If some feedback vertex set is independent, $G$ is \emph{near-bipartite}
+and $\ifvs(G)$ denotes the minimum size of such an independent set.
+We answer the following question of Dabrowski et al.\
+\cite[\S5, p.~21]{source} with an example having minima four and five.
+\begin{quote}
+\textbf{Open Problem 2.} Does there exist a $K_{1,3}$-free near-bipartite
+graph $G$ with $\ifvs(G)>\fvs(G)$?
+\end{quote}
+Here $H$-free means having no induced copy of $H$, and $K_{1,r}$ is
+the star with $r$ leaves (a claw for $r=3$). The authors also pose
+this question in \cite[Open Problem~3.1, p.~590]{ec}. Their example
+with minima two and three \cite[Fig.~1, p.~589]{ec} contains a claw
+with centre $u$ and leaves $v,v_2,v_3$ in the labelling of
+\cite[Fig.~4, p.~12]{source}.
+
+\section{A connected family}
+
+For a graph $R$, the line graph $L(R)$ has vertex set $E(R)$, with
+distinct edges adjacent when they meet. A claw is impossible since
+three edges meeting a fourth must use one of its two endpoints twice.
+Deleting vertices of $L(R)$ amounts to deleting edges of $R$, with
+independence corresponding to a matching (pairwise disjoint edges). By Ma and Ren
+\cite[Theorem~2.1]{mr}, the remaining line graph is a forest exactly
+when the remaining root graph is a disjoint union of paths, allowing
+isolated vertices. Thus ordinary deletion seeks a spanning collection
+of paths with as many edges as possible. For independent deletion,
+the omitted edges must also be pairwise disjoint.
+
+Write $ij$ for the edge joining $i$ and $j$ and put $t=10$.
+Let $R$ consist of the path $0,1,\ldots,9,t$ and the four
+additional edges $1t,27,39,6t$. For $k\ge1$, take $k$ disjoint copies
+of $R$ and join their vertices labelled $0$ in order by a path of
+$k-1$ new edges. Denote the resulting graph by $R_k$.
+
+\begin{theorem}\label{thm:main}
+For each integer $k\ge1$ there is a connected claw-free near-bipartite
+line graph $G$ of maximum degree four on $15k-1$ vertices in which the minimum size of a feedback
+vertex set is $4k+\lfloor(k-1)/2\rfloor$ and the minimum size of an
+independent feedback vertex set is $5k$.
+\end{theorem}
+
+\begin{proof}
+Take $G=L(R_k)$. The root is connected with $14k+(k-1)$ edges,
+so its line graph is connected of the stated order. Each edge meets
+at most four others since both ends have degree at most three.
+The edge $12$ meets four.
+We first count deletions within a single copy of $R$.
+
+\emph{Four edges suffice without independence.}
+A forest on eleven vertices has at most ten edges, so we must delete
+at least four. Deleting the four additional edges attains the bound.
+Equality forces a spanning path, since a ten-edge forest is connected
+and the surviving degrees must be at most two. Thus a deletion of
+$01$, which isolates $0$ within the copy, costs at least five edges
+in that copy.
+
+\emph{A matching costs five.}
+Suppose a matching of four deleted edges leaves a spanning path.
+It must meet each of the seven degree-three vertices $1,2,3,6,7,9,t$.
+It leaves $01$ intact, so it contains $12$ or $1t$.
+The automorphism $(2\ t)(3\ 6)(4\ 5)(7\ 9)$
+preserves the edge list and swaps these cases. Assume $12$ is deleted.
+The matching must also contain $6t$ or $9t$.
+
+If it contains $6t$, then $7$ can only be matched to $8$.
+The last edge must cover both $3$ and $9$, so it is $39$.
+This leaves the cycle $2,3,4,5,6,7,2$.
+If it contains $9t$, then $3$ can only be matched to $4$.
+The last edge must be $67$, leaving the cycle $2,3,9,8,7,2$.
+Both cases are impossible. The five edges $01,23,45,67,9t$ form
+a matching whose deletion leaves $0$ isolated and the path
+$4,3,9,8,7,2,1,t,6,5$.
+
+\emph{Joining the copies.}
+Every feasible deletion restricts to a feasible deletion in each copy.
+The five-edge matchings together attain $5k$, since the isolated
+vertices labelled $0$ now form a separate path.
+For ordinary deletion, each internal vertex of the joining path has
+degree three. It needs a deleted joining edge or a deleted $01$.
+The latter costs at least one edge beyond the four already counted
+in its copy. Each extra deletion thus accounts for at most two internal
+vertices, requiring at least $\lceil\max(0,k-2)/2\rceil=\lfloor(k-1)/2\rfloor$
+extra deletions. To attain this, delete the four additional edges in
+each copy and every even-numbered joining edge, starting the numbering
+at one. The retained joining edges form a matching and concatenate
+pairs of paths at their endpoints.
+\end{proof}
+
+For $k=1$ the two minima are $4$ and $5$. In general the cost of
+independence is
+\[
+  \ifvs(G)-\fvs(G)=k-\lfloor(k-1)/2\rfloor=\lfloor k/2\rfloor+1.
+\]
+
+\begin{corollary}
+For a finite simple graph $H$, every $H$-free near-bipartite graph
+has an independent minimum feedback vertex set if and only if $H$ is
+a subgraph, possibly noninduced, of the three-vertex path.
+\end{corollary}
+\begin{proof}
+Dabrowski et al.\ proved this for $H\ne K_{1,3}$
+\cite[Theorem~1.5, p.~587]{ec}, \cite[Theorem~4, p.~4]{source}.
+The claw has four vertices and hence is not a subgraph of that path.
+Theorem~\ref{thm:main} with $k=1$ gives the required failure of equality.
+\end{proof}
+
+Four is the least possible maximum degree for a strict gap. Johnson et al.\
+\cite[Theorem~10, p.~57:5]{sub} proved equality for connected graphs
+of maximum degree at most three other than the complete graph on four
+vertices. That graph has no independent feedback vertex set, and
+both minima add over components whenever they exist.
+
+\section{A linear bound for excluded stars}
+
+Dabrowski et al.\ bound $\ifvs(G)$ by $(2r^2-5r+3)\fvs(G)$
+for $K_{1,r}$-free near-bipartite graphs by counting pairs of neighbours
+\cite[Lemma~8, p.~63:7]{mf}, \cite[Lemma~14, p.~10 and Theorem~16(4), p.~11]{source}.
+Counting the decrease in cycle rank gives a linear factor, reducing
+six to three for claw-free graphs.
+
+\begin{theorem}\label{thm:rank}
+Let $r\ge3$ be an integer. In every finite simple $K_{1,r}$-free
+near-bipartite graph $G$, each inclusion-minimal feedback vertex set
+$S$ has size at most $(2r-3)\fvs(G)$, where $\fvs(G)$ is the minimum
+feedback vertex set size. The factor is sharp even when $S$ is required
+to be independent and inclusion-minimal.
+\end{theorem}
+\begin{proof}
+As in \cite[Lemma~8]{mf}, colour an independent feedback vertex set
+with one colour and the remaining forest with two others.
+At most $r-1$ neighbours of any vertex have each of the two other
+colours, so every degree is at most $2r-2$.
+
+Write $\beta(G)=|E(G)|-|V(G)|+c(G)$ for the cycle rank, where
+$c(G)$ counts components. We recall the degree bound of Beineke and
+Vandell \cite{bv}, stated for connected graphs in
+\cite[Corollary~1.1, p.~286]{bb}. We give the count for arbitrary graphs in the stated class,
+obtaining
+\[
+       |S|\ \le\ \beta(G)\ \le\ (2r-3)\fvs(G).
+\]
+Deleting a vertex of current degree $d$ replaces its component by
+$q$ components. The edge count falls by $d$, the vertex count by one
+and the component count changes by $q-1$, so the rank falls by $d-q$.
+This is zero for an isolated vertex and at most $2r-3$ otherwise,
+since $q\ge1$ when $d>0$. Deleting a minimum feedback vertex set
+leaves a forest of rank zero, giving the second inequality.
+
+For the first inequality, delete $S$ in any order. By inclusion-minimality,
+restoring any one $x\in S$ to $G-S$ creates a cycle. That cycle is still
+present just before $x$ is deleted. Two neighbours of $x$ therefore
+remain connected after its deletion, and every component formed
+contains a neighbour. Hence $q\le d-1$ and each deletion lowers
+the rank by at least one.
+
+For sharpness put $p=r-1$. Take triangles $ta_i b_i$
+for $1\le i\le p$ sharing only $t$. For $1\le i<p$ add a new vertex $c_i$ adjacent just to
+$b_i,b_{i+1}$. The neighbours of $t$ induce $p$ disjoint edges.
+At $b_i$, the neighbours $t,a_i$ are adjacent
+and the other neighbours belong to $\{c_1,\ldots,c_{p-1}\}$. All other vertices have degree two, so the
+graph is $K_{1,r}$-free. Deleting $t$ leaves a tree, giving minimum
+one. All $a_i$ and $c_i$ together form an independent feedback vertex
+set of size $2p-1$. Its complement induces a star, and restoring any
+one vertex creates a cycle.
+\end{proof}
+
+In the sharpness example, $\ifvs(G)=1$ because the singleton $\{t\}$
+is independent. For the ratio of the two minima we obtain the
+following bounds.
+
+\begin{corollary}
+For each integer $r\ge3$, let $C_r$ be the supremum, over finite simple
+$K_{1,r}$-free near-bipartite graphs containing a cycle, of the minimum
+independent feedback vertex set size divided by the minimum feedback
+vertex set size. Then
+\[
+       \max\{5/4,(2r-3)/3\}\ \le\ C_r\ \le\ 2r-3.
+\]
+\end{corollary}
+\begin{proof}
+A smallest independent feedback vertex set is inclusion-minimal since
+each subset is independent. Theorem~\ref{thm:rank} gives the upper
+bound. Theorem~\ref{thm:main} with $k=1$ gives $5/4$, since every
+induced star with at least three leaves contains a claw.
+
+For the other lower bound, start with
+a triangle and at each of its vertices attach $r-2$ triangles, each
+using two new vertices. Each original neighbourhood induces $r-1$
+disjoint edges, so the graph is $K_{1,r}$-free. Three disjoint attached
+triangles force three deletions and deleting the original triangle
+suffices. An independent deletion must take exactly one original vertex
+and at least one new vertex from each triangle attached to either of
+the other two. Selecting one new vertex per such triangle
+together with the chosen original vertex gives an independent set.
+Its deletion leaves isolated edges and a tree whose central edge joins
+the two remaining original vertices. Thus $\ifvs(G)=1+2(r-2)=2r-3$
+and $\fvs(G)=3$.
+\end{proof}
+
+\newpage
+\section{Verification}
+The \href{https://github.com/the-omega-institute/trureturing/blob/bf4be44ce6c232eb495d75eb5a4f94f1e890a613/D5/S3/Combinatorics/Graph/VertexDeletion/DabrowskiIndependentFeedback.lean}{Lean theorem}
+\texttt{DabrowskiIndependentFeedback.openProblem2}
+proves the existence of a claw-free near-bipartite graph on fourteen
+vertices with strict inequality. Its proof uses the line graph from
+Theorem~\ref{thm:main} for $k=1$. The lemmas
+\texttt{ordinary\_minimum} and \texttt{independent\_minimum} give
+the respective minima four and five by embedding the remaining graphs
+in paths and ruling out smaller sets that meet the required cycles.
+
+An enumeration of all vertex subsets confirms both minima for this
+graph. The proofs of connectivity, the degree threshold, the formulas
+for arbitrary $k$, the classification and the bounds in Section~3 are
+given above.
+
+\begin{thebibliography}{9}
+\bibitem{bb}
+S. Bau and L.~W. Beineke,
+\href{https://ajc.maths.uq.edu.au/download/25/ajc-v25-p285.pdf}{\emph{The decycling number of graphs}},
+Australasian Journal of Combinatorics \textbf{25} (2002), 285--298.
+\bibitem{bv}
+L.~W. Beineke and R.~C. Vandell,
+\href{https://doi.org/10.1002/(SICI)1097-0118(199705)25:1\%3C59::AID-JGT4\%3E3.0.CO;2-H}{\emph{Decycling graphs}},
+Journal of Graph Theory \textbf{25} (1997), 59--77.
+\bibitem{mf}
+K.~K. Dabrowski, M. Johnson, G. Paesani, D. Paulusma and V. Zamaraev,
+\emph{On the Price of Independence for Vertex Cover, Feedback Vertex Set
+and Odd Cycle Transversal}, MFCS 2018, LIPIcs \textbf{117}, 63:1--63:15.
+\href{https://doi.org/10.4230/LIPIcs.MFCS.2018.63}{doi:10.4230/LIPIcs.MFCS.2018.63}.
+\bibitem{ec}
+K.~K. Dabrowski, M. Johnson, G. Paesani, D. Paulusma and V. Zamaraev,
+\href{https://www.iam.fmph.uniba.sk/amuc/ojs/index.php/amuc/article/view/1289}{\emph{Independent transversals versus transversals}},
+Acta Mathematica Universitatis Comenianae \textbf{88} (2019), 585--591.
+\bibitem{source}
+K.~K. Dabrowski, M. Johnson, G. Paesani, D. Paulusma and V. Zamaraev,
+\emph{On the price of independence for vertex cover, feedback vertex set
+and odd cycle transversal}, European Journal of Combinatorics
+\textbf{117} (2024), 103821.
+\href{https://doi.org/10.1016/j.ejc.2023.103821}{doi:10.1016/j.ejc.2023.103821}.
+Page numbers refer to the \href{https://ndownloader.figshare.com/files/70061724}{journal proof}.
+\bibitem{sub}
+M. Johnson, B. Martin, S. Pandey, D. Paulusma, S. Smith and E.~J. van Leeuwen,
+\emph{Complexity Framework for Forbidden Subgraphs III: When Problems Are
+Tractable on Subcubic Graphs}, MFCS 2023, LIPIcs \textbf{272}, 57:1--57:15.
+\href{https://doi.org/10.4230/LIPIcs.MFCS.2023.57}{doi:10.4230/LIPIcs.MFCS.2023.57}.
+\bibitem{mr}
+M. Ma and H. Ren, \emph{The decycling number of a line graph},
+Discrete Mathematics \textbf{348} (2025), 114291.
+\href{https://doi.org/10.1016/j.disc.2024.114291}{doi:10.1016/j.disc.2024.114291}.
+\end{thebibliography}
+
+\smallskip
+\noindent\small \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+\href{https://creativecommons.org/licenses/by/4.0/}{Creative Commons Attribution 4.0 International (CC BY 4.0)}.
+\end{document}

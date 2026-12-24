@@ -1,0 +1,164 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:dabrowski-et-al-2024-open-problem-2:1:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "bf4be44ce6c232eb495d75eb5a4f94f1e890a613",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/bf4be44ce6c232eb495d75eb5a4f94f1e890a613/D5/S3/Combinatorics/Graph/VertexDeletion/DabrowskiIndependentFeedback.lean"
+      },
+      "lineage": "collected:dabrowski-et-al-2024-open-problem-2:s1",
+      "macros": {
+        "\\fvs": "\\operatorname{fvs}",
+        "\\ifvs": "\\operatorname{ifvs}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "dabrowski-et-al-2024-open-problem-2",
+      "scope": "in_scope",
+      "statement": "For each integer $k\\ge1$ there is a connected claw-free near-bipartite\nline graph $G$ of maximum degree four on $15k-1$ vertices in which the minimum size of a feedback\nvertex set is $4k+\\lfloor(k-1)/2\\rfloor$ and the minimum size of an\nindependent feedback vertex set is $5k$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "An unbounded gap for independent feedback vertex sets in claw-free graphs. Answering the question of Dabrowski, Johnson, Paesani, Paulusma and Zamaraev",
+      "toolchain": null,
+      "version": 1,
+      "work": "dabrowski-et-al-2024-open-problem-2"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:dabrowski-et-al-2024-open-problem-2:1:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "bf4be44ce6c232eb495d75eb5a4f94f1e890a613",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/bf4be44ce6c232eb495d75eb5a4f94f1e890a613/D5/S3/Combinatorics/Graph/VertexDeletion/DabrowskiIndependentFeedback.lean"
+      },
+      "lineage": "collected:dabrowski-et-al-2024-open-problem-2:s2",
+      "macros": {
+        "\\fvs": "\\operatorname{fvs}",
+        "\\ifvs": "\\operatorname{ifvs}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "dabrowski-et-al-2024-open-problem-2",
+      "scope": "in_scope",
+      "statement": "For a finite simple graph $H$, every $H$-free near-bipartite graph\nhas an independent minimum feedback vertex set if and only if $H$ is\na subgraph, possibly noninduced, of the three-vertex path.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "An unbounded gap for independent feedback vertex sets in claw-free graphs. Answering the question of Dabrowski, Johnson, Paesani, Paulusma and Zamaraev",
+      "toolchain": null,
+      "version": 1,
+      "work": "dabrowski-et-al-2024-open-problem-2"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:dabrowski-et-al-2024-open-problem-2:1:s3",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "bf4be44ce6c232eb495d75eb5a4f94f1e890a613",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/bf4be44ce6c232eb495d75eb5a4f94f1e890a613/D5/S3/Combinatorics/Graph/VertexDeletion/DabrowskiIndependentFeedback.lean"
+      },
+      "lineage": "collected:dabrowski-et-al-2024-open-problem-2:s3",
+      "macros": {
+        "\\fvs": "\\operatorname{fvs}",
+        "\\ifvs": "\\operatorname{ifvs}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "dabrowski-et-al-2024-open-problem-2",
+      "scope": "in_scope",
+      "statement": "Let $r\\ge3$ be an integer. In every finite simple $K_{1,r}$-free\nnear-bipartite graph $G$, each inclusion-minimal feedback vertex set\n$S$ has size at most $(2r-3)\\fvs(G)$, where $\\fvs(G)$ is the minimum\nfeedback vertex set size. The factor is sharp even when $S$ is required\nto be independent and inclusion-minimal.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "An unbounded gap for independent feedback vertex sets in claw-free graphs. Answering the question of Dabrowski, Johnson, Paesani, Paulusma and Zamaraev",
+      "toolchain": null,
+      "version": 1,
+      "work": "dabrowski-et-al-2024-open-problem-2"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:dabrowski-et-al-2024-open-problem-2:1:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "bf4be44ce6c232eb495d75eb5a4f94f1e890a613",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/bf4be44ce6c232eb495d75eb5a4f94f1e890a613/D5/S3/Combinatorics/Graph/VertexDeletion/DabrowskiIndependentFeedback.lean"
+      },
+      "lineage": "collected:dabrowski-et-al-2024-open-problem-2:s4",
+      "macros": {
+        "\\fvs": "\\operatorname{fvs}",
+        "\\ifvs": "\\operatorname{ifvs}"
+      },
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "dabrowski-et-al-2024-open-problem-2",
+      "scope": "in_scope",
+      "statement": "For each integer $r\\ge3$, let $C_r$ be the supremum, over finite simple\n$K_{1,r}$-free near-bipartite graphs containing a cycle, of the minimum\nindependent feedback vertex set size divided by the minimum feedback\nvertex set size. Then\n\\[\n       \\max\\{5/4,(2r-3)/3\\}\\ \\le\\ C_r\\ \\le\\ 2r-3.\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "An unbounded gap for independent feedback vertex sets in claw-free graphs. Answering the question of Dabrowski, Johnson, Paesani, Paulusma and Zamaraev",
+      "toolchain": null,
+      "version": 1,
+      "work": "dabrowski-et-al-2024-open-problem-2"
+    }
+  ]
+}
