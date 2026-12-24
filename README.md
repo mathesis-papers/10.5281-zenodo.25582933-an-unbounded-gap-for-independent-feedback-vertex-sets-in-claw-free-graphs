@@ -5,13 +5,15 @@
 A fourteen-vertex line graph answers Open Problem 2 of Dabrowski, Johnson, Paesani, Paulusma and Zamaraev (European Journal of Combinatorics 117, 103821, §5, p. 21) affirmatively. Four vertices suffice to destroy all cycles, but five are needed if the deleted vertices must be independent. The obstruction is that no matching of four edges in the underlying graph leaves a spanning path. Joining copies gives an unbounded additive gap in connected claw-free near-bipartite graphs. For r ≥ 3, tracking cycle rank shows that in K₁,ᵣ-free near-bipartite graphs the independent minimum is at most 2r − 3 times the ordinary minimum.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25582934](https://doi.org/10.5281/zenodo.25582934)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25582933](https://doi.org/10.5281/zenodo.25582933)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [dabrowski-et-al-2024-open-problem-2](https://mathesis-omega-research.apps.chrono-ai.fun/papers/dabrowski-et-al-2024-open-problem-2?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). An unbounded gap for independent feedback vertex sets in claw-free graphs. Answering the question of Dabrowski, Johnson, Paesani, Paulusma and Zamaraev. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/dabrowski-et-al-2024-open-problem-2?version=1
+Haobo Ma, Wenlin Zhang (2026). An unbounded gap for independent feedback vertex sets in claw-free graphs. Answering the question of Dabrowski, Johnson, Paesani, Paulusma and Zamaraev. Mathesis, version 1. https://doi.org/10.5281/zenodo.25582934
 
 ## Statement progress
 
